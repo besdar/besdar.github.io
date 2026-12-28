@@ -16,7 +16,7 @@
         "check:format": "prettier --check .",
         "check:styles": "stylelint \"./src/**/*.css\"",
         "check:types": "tsc --noEmit",
-        "check:tests": "node --experimental-vm-modules node_modules/jest/bin/jest.js --runInBand",
+        "check:tests": "vitest run",
         "check:all": "npm run check:js && npm run check:format && npm run check:styles && npm run check:types && npm run check:tests",
         "eslint:fix": "eslint --fix . && prettier --write .",
         "styles:fix": "stylelint --fix \"./src/**/*.css\"",
@@ -36,32 +36,24 @@
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
-        "@jest/globals": "^30.5.2",
         "@mdx-js/rollup": "^3.1.1",
         "classnames": "^2.5.1",
         "esbuild": "^0.28.2",
         "eslint": "^10.17.0",
         "eslint-config-prettier": "^10.2.0",
         "gh-pages": "^6.3.0",
-        "identity-obj-proxy": "^3.0.0",
-        "jest": "^30.5.2",
-        "jest-environment-jsdom": "^30.5.2",
+        "jsdom": "^31.3.0",
         "preact": "^11.3.0",
         "preact-render-to-string": "^6.8.4",
         "prettier": "^3.10.3",
         "stylelint": "^18.3.0",
         "stylelint-config-standard": "^41.1.0",
-        "ts-jest": "^29.4.16",
         "typescript": "^6.0.3",
         "typescript-eslint": "^8.78.0",
-        "vite": "^8.4.6"
+        "vite": "^8.4.6",
+        "vitest": "^5.1.2"
     },
     "engines": {
         "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
-    },
-    "overrides": {
-        "glob": "^15.0.17",
-        "minimatch": "^11.0.28",
-        "parse5": "^8.1.1"
     }
 }

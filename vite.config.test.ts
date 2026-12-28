@@ -1,7 +1,7 @@
 /**
- * @jest-environment node
+ * @vitest-environment node
  */
-import { describe, expect, it } from "@jest/globals";
+import { describe, expect, it } from "vitest";
 import { getCssAssetFileName, getCssModuleClassName } from "./vite.config.helpers";
 
 describe("Vite CSS helpers", () => {
