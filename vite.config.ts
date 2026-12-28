@@ -21,13 +21,13 @@ export default defineConfig({
         },
     },
     plugins: [{ enforce: "pre", ...mdx({ jsxImportSource: "preact" }) }, removeStyleEntryChunks()],
-    esbuild: {
-        jsxImportSource: "preact",
+    oxc: {
+        jsx: { runtime: "automatic", importSource: "preact" },
     },
     build: {
         emptyOutDir: false,
         outDir: "dist",
-        rollupOptions: {
+        rolldownOptions: {
             input: {
                 index: "src/app/entrypoint/index.ts",
                 ...Object.fromEntries(Object.entries(styleEntryFiles).map(([styleName, stylePath]) => [`style-${styleName}`, stylePath])),

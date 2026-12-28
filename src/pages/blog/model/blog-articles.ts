@@ -6,7 +6,7 @@ import type { BlogArticle } from "./blog-article";
 export const sortBlogArticlesByTitle = (articles: BlogArticle[]) =>
     [...articles].sort((first, second) => first.metadata.title.localeCompare(second.metadata.title));
 
-export const blogArticles: BlogArticle[] = sortBlogArticlesByTitle([
+export const blogArticles = sortBlogArticlesByTitle([
     {
         Content: HpCm1015DirectUsbArticle,
         metadata: hpCm1015DirectUsbMetadata,
