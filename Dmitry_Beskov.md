@@ -142,20 +142,3 @@ Faculty of Radio Engineering and Telecommunications
 - At the end of my studies, I gave all my materials for the four years to all the first-year students and got a lot of positive feedback from them
 
 Stack: HTTP, OSI Model, C++, Git.
-
-## Projects
-
-### [Wordum](https://github.com/besdar/wordum)
-
-- Solely developed and designed a user-friendly interface for creating and managing personalized flashcard collections, enhancing user experience with the application and learning efficiency.
-- Implemented an automatic field-filling feature that populates translations, audio, and usage examples, streamlining the vocabulary learning process.
-- Designed and integrated diverse learning exercises, including listening and writing tasks, to reinforce vocabulary retention and improve user outcomes.
-- Utilized an open spaced repetition algorithm to optimize study sessions and improve long-term retention of learned material.
-- Contributed to the open-source community by making Wordum fully accessible under GPL3.
-
-Activity context:
-Wordum is a language learning application designed to enhance vocabulary acquisition through interactive flashcards. This project was inspired by my own
-language learning experience, where I sought a more efficient way to incorporate audio and contextual information into my studies. To date, there are 10+
-versions of the app, with regular updates based on user feedback and feature requests.
-
-Stack: React, TypeScript, ReactNative, Jest&RTL.

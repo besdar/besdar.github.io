@@ -1,17 +1,15 @@
 <!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <title>Printing and Scanning on Ubuntu 24.04 with HP CM1015 MFP - Dmitry Beskov</title>
-    <meta name="description" content="Configure an HP Color LaserJet CM1015 MFP on Ubuntu 24.04 with direct USB, HPLIP, CUPS, and SANE.">
-    <meta name="author" content="Dmitry Beskov">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-
-    <link rel="stylesheet" href="../../css/base.css">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
+        <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+        <title>Printing and Scanning on Ubuntu 24.04 with HP CM1015 MFP - Dmitry Beskov</title>
+        <meta name="description" content="Configure an HP Color LaserJet CM1015 MFP on Ubuntu 24.04 with direct USB, HPLIP, CUPS, and SANE." />
+        <meta name="author" content="Dmitry Beskov" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+             <link rel="stylesheet" href="../../css/base.css">
     <link rel="stylesheet" href="../../css/header.css">
     <link rel="stylesheet" href="../../css/cvPage.css">
     <link rel="stylesheet" href="../../css/contacts.css">
@@ -28,10 +26,10 @@
     <link rel="stylesheet" href="../../css/inlineTooltip.css">
     <link rel="stylesheet" href="../../css/pdfButton.css">
     <link rel="stylesheet" href="../../css/blog.css">
-</head>
+    </head>
 
-<body class="">
-    <header class="body-header_am3jfI"><div class="header-title_FK1dGI"><a class="header-title-home-link_TJrQnn" href="../../"><h1 class="header-title-employee-name_zKT-NU">Dmitry Beskov</h1></a><h2 class="header-title-job-position_htkKrW">Frontend Developer</h2></div><nav aria-label="Site navigation" class="site-nav_mCUNwU"><a class="site-nav-link_ImJAoI link_sbG9tI" href="../../">CV</a><a class="site-nav-link_ImJAoI link_sbG9tI" href="../">Articles</a></nav></header><main class="blog-content_oKGG3K" id="main-content" tabindex="-1"><article class="blog-article_skCMyk"><h1 class="blog-title_E7TyjS">Printing and Scanning on Ubuntu 24.04 with HP CM1015 MFP via Direct USB</h1>
+    <body class="">
+        <header class="body-header_am3jfI"><div class="header-title_FK1dGI"><a class="header-title-home-link_TJrQnn" href="../../"><h1 class="header-title-employee-name_zKT-NU">Dmitry Beskov</h1></a><h2 class="header-title-job-position_htkKrW">Frontend Developer</h2></div><nav aria-label="Site navigation" class="site-nav_mCUNwU"><a class="site-nav-link_ImJAoI link_sbG9tI" href="../../">CV</a><a class="site-nav-link_ImJAoI link_sbG9tI" href="../">Articles</a><button aria-label="Switch theme" class="theme-switcher_XFWtvT" data-theme-switcher="true" type="button">Theme</button></nav></header><main class="blog-content_oKGG3K" id="main-content" tabindex="-1"><article class="blog-article_skCMyk"><h1 class="blog-title_E7TyjS">Printing and Scanning on Ubuntu 24.04 with HP CM1015 MFP via Direct USB</h1>
 <p>This guide explains how to configure an HP Color LaserJet CM1015 MFP for full printing and scanning functionality on a PC running Ubuntu 24.04.2. The CM1015 MFP connects through USB 2.0, so a previous network-based solution through a router USB port is not applicable.</p>
 <p>The central issue is the reliance on the <strong>TP-Link USB Printer Controller Utility</strong> in the previous Windows setup. That utility is available for Windows and macOS, but not Linux. Since the CM1015 MFP does not have a built-in Ethernet port, the reliable solution is a direct USB connection to the computer.</p>
 <p>This process uses Ubuntu's standard printing and scanning frameworks, <strong>CUPS</strong> and <strong>SANE</strong>, plus HP's official Linux driver suite, <strong>HPLIP</strong>.</p>
@@ -146,7 +144,6 @@
 <li class="blog-list-item_HQsiiA"><a class="link_sbG9tI" href="https://github.com/make-github-pseudonymous-again/blog/blob/master/content/post/2018-10-27-setup-a-hp-printer-scanner-with-cups-and-sane-on-arch-linux.md" rel="noopener noreferrer" target="_blank">Setup a HP printer/scanner with CUPS and SANE on Arch Linux</a></li>
 <li class="blog-list-item_HQsiiA"><a class="link_sbG9tI" href="https://medium.com/@anzaloquin/how-to-configure-an-hp-scanner-on-ubuntu-overcoming-common-challenges-and-exploring-free-software-bf0a876cda07" rel="noopener noreferrer" target="_blank">How to Configure an HP Scanner on Ubuntu</a></li>
 </ol></article></main>
-    <script async type="module" src="../../assets/index.js"></script>
-</body>
-
+        <script async type="module" src="../../assets/index.js"></script>
+    </body>
 </html>

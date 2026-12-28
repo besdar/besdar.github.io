@@ -1,17 +1,15 @@
 <!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'">
-    <meta http-equiv="X-Content-Type-Options" content="nosniff">
-    <title>Fixing Selective Microphone Failure on Ubuntu 24.04 - Dmitry Beskov</title>
-    <meta name="description" content="Fix a Lenovo and Ubuntu microphone channel mismatch where Sound Recorder works but WebRTC apps hear silence or static.">
-    <meta name="author" content="Dmitry Beskov">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
-
-    <link rel="stylesheet" href="../../css/base.css">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'" />
+        <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+        <title>Fixing Selective Microphone Failure on Ubuntu 24.04 - Dmitry Beskov</title>
+        <meta name="description" content="Fix a Lenovo and Ubuntu microphone channel mismatch where Sound Recorder works but WebRTC apps hear silence or static." />
+        <meta name="author" content="Dmitry Beskov" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+             <link rel="stylesheet" href="../../css/base.css">
     <link rel="stylesheet" href="../../css/header.css">
     <link rel="stylesheet" href="../../css/cvPage.css">
     <link rel="stylesheet" href="../../css/contacts.css">
@@ -28,10 +26,10 @@
     <link rel="stylesheet" href="../../css/inlineTooltip.css">
     <link rel="stylesheet" href="../../css/pdfButton.css">
     <link rel="stylesheet" href="../../css/blog.css">
-</head>
+    </head>
 
-<body class="">
-    <header class="body-header_am3jfI"><div class="header-title_FK1dGI"><a class="header-title-home-link_TJrQnn" href="../../"><h1 class="header-title-employee-name_zKT-NU">Dmitry Beskov</h1></a><h2 class="header-title-job-position_htkKrW">Frontend Developer</h2></div><nav aria-label="Site navigation" class="site-nav_mCUNwU"><a class="site-nav-link_ImJAoI link_sbG9tI" href="../../">CV</a><a class="site-nav-link_ImJAoI link_sbG9tI" href="../">Articles</a></nav></header><main class="blog-content_oKGG3K" id="main-content" tabindex="-1"><article class="blog-article_skCMyk"><h1 class="blog-title_E7TyjS">Fixing Selective Microphone Failure on Ubuntu 24.04: The &quot;Ghost Stereo&quot; Problem</h1>
+    <body class="">
+        <header class="body-header_am3jfI"><div class="header-title_FK1dGI"><a class="header-title-home-link_TJrQnn" href="../../"><h1 class="header-title-employee-name_zKT-NU">Dmitry Beskov</h1></a><h2 class="header-title-job-position_htkKrW">Frontend Developer</h2></div><nav aria-label="Site navigation" class="site-nav_mCUNwU"><a class="site-nav-link_ImJAoI link_sbG9tI" href="../../">CV</a><a class="site-nav-link_ImJAoI link_sbG9tI" href="../">Articles</a><button aria-label="Switch theme" class="theme-switcher_XFWtvT" data-theme-switcher="true" type="button">Theme</button></nav></header><main class="blog-content_oKGG3K" id="main-content" tabindex="-1"><article class="blog-article_skCMyk"><h1 class="blog-title_E7TyjS">Fixing Selective Microphone Failure on Ubuntu 24.04: The &quot;Ghost Stereo&quot; Problem</h1>
 <p>If you've recently installed Ubuntu 24.04 on a Lenovo laptop, particularly the IdeaPad 320 series, and found that your microphone works perfectly in <strong>GNOME Sound Recorder</strong> but fails completely in <strong>Telegram</strong>, <strong>Chromium</strong>, or <strong>Google Meet</strong>, you are likely dealing with a &quot;Ghost Stereo&quot; mismatch.</p>
 <p>This guide explains why this happens and how to fix it permanently using PipeWire.</p>
 <h2 class="blog-heading_4rqRAY">The Problem: One App Works, Others Don't</h2>
@@ -109,7 +107,6 @@ flags = [ ]
 <li class="blog-list-item_HQsiiA">Restart the browser.</li>
 </ol>
 <p>By remapping the channel to mono, you provide a clean master signal that applications cannot misinterpret, finally giving you reliable audio for work and calls.</p></article></main>
-    <script async type="module" src="../../assets/index.js"></script>
-</body>
-
+        <script async type="module" src="../../assets/index.js"></script>
+    </body>
 </html>
